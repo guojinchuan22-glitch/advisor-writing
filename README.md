@@ -7,8 +7,10 @@
 **想马上试**　如果 WorkBuddy 能下载文件并读本地目录，复制下面这句话。它会按文件里的说明带你开始，本次试用不需要先安装。
 
 ```text
-请下载 https://github.com/guojinchuan22-glitch/advisor-writing/raw/refs/heads/main/downloads/advisor-writing.zip 到新文件夹，解压后阅读 advisor-writing/SKILL.md，按里面的首次使用指引开始师门笔法。先带我选论文，不要扫描我的电脑或整个文献库。
+请把 https://github.com/guojinchuan22-glitch/advisor-writing/raw/refs/heads/main/downloads/advisor-writing.zip 下载到当前目录的新文件夹，解压并阅读 advisor-writing/SKILL.md，按首次使用指引开始师门笔法。只发选论文的提示，不安装、不运行脚本、不扫描电脑或文献库。
 ```
+
+**如果提示需要授权**　只允许这次下载、解压和读取。只读对话无法替你下载，可以改用下方的手动导入。看到选论文提示后，回复“Zotero”或“先看示例”就能继续。
 
 **想留着以后用**　[下载师门笔法技能包](downloads/advisor-writing.zip?raw=true)，在 WorkBuddy 的「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」中选择这个 ZIP。确认「已安装」中能看到它，新开对话发一句话。
 
@@ -56,7 +58,7 @@
 
 改完看三点。两个时刻各用了多少路段，是否仍是开敞处减树下，两处引用是否还只支持路面温度和配对设点。写法可以不同，事实必须对得上。示例中的论文和引文均不能作为真实研究引用。
 
-熟悉 Python 的使用者可在完整试用包根目录运行 `python tests/smoke.py` 检查分组、上下文和数字核对工具。它不会调用模型或生成改稿。
+熟悉 Python 的使用者可在完整仓库的根目录运行 `python tests/smoke.py` 检查分组、上下文和数字核对工具。它不会调用模型或生成改稿。
 
 其他支持 Skill 的助手可使用 [advisor-writing](advisor-writing/) 文件夹，或按 [SKILL.md](advisor-writing/SKILL.md) 执行。调用名为 `advisor-writing`，支持美元符号调用的助手也可以使用 `$advisor-writing`。
 
