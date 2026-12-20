@@ -4,13 +4,21 @@
 
 ## 第一次用 WorkBuddy
 
-**想马上试**　如果 WorkBuddy 能下载文件并读本地目录，复制下面这句话。它会按文件里的说明带你开始，本次试用不需要先安装。
+**复制这句话，发到 WorkBuddy 新任务里。**
+
+```text
+请从 https://github.com/guojinchuan22-glitch/advisor-writing 下载师门笔法，带我开始选论文。只在当前目录试用，不安装，不扫描文献库。
+```
+
+这会下载整个仓库，包括练习材料。看到选论文的提示后，回复“Zotero”或“先看示例”就能继续，暂时不需要交初稿。
+
+**只想下载技能包**　也可以用下面这句，跳过练习材料。
 
 ```text
 请把 https://github.com/guojinchuan22-glitch/advisor-writing/raw/refs/heads/main/downloads/advisor-writing.zip 下载到当前目录的新文件夹，解压并阅读 advisor-writing/SKILL.md，按首次使用指引开始师门笔法。只发选论文的提示，不安装、不运行脚本、不扫描电脑或文献库。
 ```
 
-**如果提示需要授权**　只允许这次下载、解压和读取。只读对话无法替你下载，可以改用下方的手动导入。看到选论文提示后，回复“Zotero”或“先看示例”就能继续。
+**如果提示需要授权**　只允许这次下载、解压和读取。只读对话无法替你下载，可以改用下方的手动导入。
 
 **想留着以后用**　[下载师门笔法技能包](downloads/advisor-writing.zip?raw=true)，在 WorkBuddy 的「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」中选择这个 ZIP。确认「已安装」中能看到它，新开对话发一句话。
 
