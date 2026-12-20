@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "generator": {
+    "name": "book-to-skill",
+    "version": "2.1.0"
+  },
+  "generated_on": "2026-12-20",
+  "extraction_mode": "text",
+  "total_sources": 2,
+  "sources": [
+    {
+      "filename": "writing.pdf",
+      "sha256": "710bfd30024deb08d03c3e80123edfdcb3d8d9a64176a632b7ac7eaacb09ae15",
+      "format": "pdf",
+      "extraction_method": "pypdf"
+    },
+    {
+      "filename": "science.pdf",
+      "sha256": "d52dd460092accfaa05abc076cc3e949ff1cd8f7a89a3d8d8f1ef5ec052c731f",
+      "format": "pdf",
+      "extraction_method": "pypdf"
+    }
+  ],
+  "additional_reading": {
+    "title": "《语法修辞讲话》",
+    "scope": "1951年报刊连载12个日期的相关片段，非全书。首个链接为书目，其余为连载位置。",
+    "source_urls": [
+      "https://opac.uibe.edu.cn/opac/book/ff2323b579194e940ead754841ff7ed9",
+      "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/07/1951-07-04.htm",
+      "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/07/1951-07-07.htm",
+      "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/08/1951-08-15.htm",
+      "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/08/1951-08-18.htm",
+      "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/08/1951-08-22.htm",
+      "https://www.rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/09/1951-09-12.htm",
+      "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/09/1951-09-19.htm",
+      "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/09/1951-09-22.htm",
+      "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/09/1951-09-26.htm",
+      "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/09/1951-09-29.htm",
+      "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/10/1951-10-03.htm",
+      "https://rmrb.zhouenlai.info/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%881946-2003%EF%BC%89/1951/10/1951-10-13.htm"
+    ],
+    "applied_in": "references/chinese.md"
+  }
+}
