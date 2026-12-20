@@ -1,0 +1,4 @@
+interface:
+  display_name: "师门笔法"
+  short_description: "第一次用可从 Zotero 或文件夹选范文，改完中文初稿再留写法档案。"
+  default_prompt: "开始师门笔法。请用 $advisor-writing 带我选范文，材料齐了先给修订全文。"
